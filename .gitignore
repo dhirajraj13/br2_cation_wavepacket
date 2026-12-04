@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/
+test_results/
+*.npz
+*.png
+synthetic_test_pes.dat
+test.dat
